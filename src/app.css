@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Tokens del diseño (02, D-14). Papel claro: el color marca estado y el estado siempre se lee en texto. */
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-papel: #f4f3ee;
+  --color-tinta: #1c2226;
+  --color-niebla: #5c6469;
+  --color-linea: #dad8d0;
+  --color-acento: #0e6b70;
+  --color-ok: #2f7d4f;
+  --color-aviso: #9a5f0a;
+  --color-critica: #b42318;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-papel);
+  color: var(--color-tinta);
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+}
